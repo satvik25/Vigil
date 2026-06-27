@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		D16F08512FEF0F0E0080E16B /* Alarm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Alarm.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D16F08512FEF0F0E0080E16B /* Vigil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vigil.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		D16F08522FEF0F0E0080E16B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D16F08512FEF0F0E0080E16B /* Alarm.app */,
+				D16F08512FEF0F0E0080E16B /* Vigil.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D16F08502FEF0F0E0080E16B /* Alarm */ = {
+		D16F08502FEF0F0E0080E16B /* Vigil */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D16F085C2FEF0F100080E16B /* Build configuration list for PBXNativeTarget "Alarm" */;
+			buildConfigurationList = D16F085C2FEF0F100080E16B /* Build configuration list for PBXNativeTarget "Vigil" */;
 			buildPhases = (
 				D16F084D2FEF0F0E0080E16B /* Sources */,
 				D16F084E2FEF0F0E0080E16B /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				D16F08532FEF0F0E0080E16B /* Alarm */,
 			);
-			name = Alarm;
+			name = Vigil;
 			packageProductDependencies = (
 			);
 			productName = Alarm;
-			productReference = D16F08512FEF0F0E0080E16B /* Alarm.app */;
+			productReference = D16F08512FEF0F0E0080E16B /* Vigil.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = D16F084C2FEF0F0E0080E16B /* Build configuration list for PBXProject "Alarm" */;
+			buildConfigurationList = D16F084C2FEF0F0E0080E16B /* Build configuration list for PBXProject "Vigil" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D16F08502FEF0F0E0080E16B /* Alarm */,
+				D16F08502FEF0F0E0080E16B /* Vigil */,
 			);
 		};
 /* End PBXProject section */
@@ -253,6 +253,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -263,7 +264,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.satvik.Alarm;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satvik.vigil;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -284,6 +285,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -294,7 +296,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.satvik.Alarm;
+				PRODUCT_BUNDLE_IDENTIFIER = com.satvik.vigil;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -309,7 +311,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D16F084C2FEF0F0E0080E16B /* Build configuration list for PBXProject "Alarm" */ = {
+		D16F084C2FEF0F0E0080E16B /* Build configuration list for PBXProject "Vigil" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D16F085A2FEF0F100080E16B /* Debug */,
@@ -318,7 +320,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D16F085C2FEF0F100080E16B /* Build configuration list for PBXNativeTarget "Alarm" */ = {
+		D16F085C2FEF0F100080E16B /* Build configuration list for PBXNativeTarget "Vigil" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D16F085D2FEF0F100080E16B /* Debug */,
