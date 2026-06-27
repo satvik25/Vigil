@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct AlarmApp: App {
+struct VigilApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

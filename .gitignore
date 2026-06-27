@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+build/
+
+# User-specific Xcode settings
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+
+# macOS
+.DS_Store
+
+# Archives
+*.xcarchive

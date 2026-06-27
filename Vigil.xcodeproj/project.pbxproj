@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D16F08532FEF0F0E0080E16B /* Alarm */ = {
+		D16F08532FEF0F0E0080E16B /* Vigil */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Alarm;
+			path = Vigil;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		D16F08482FEF0F0E0080E16B = {
 			isa = PBXGroup;
 			children = (
-				D16F08532FEF0F0E0080E16B /* Alarm */,
+				D16F08532FEF0F0E0080E16B /* Vigil */,
 				D16F08522FEF0F0E0080E16B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				D16F08532FEF0F0E0080E16B /* Alarm */,
+				D16F08532FEF0F0E0080E16B /* Vigil */,
 			);
 			name = Vigil;
 			packageProductDependencies = (
