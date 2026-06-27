@@ -27,7 +27,7 @@ struct ContentView: View {
                     AlarmRow(alarm: $alarm)
                 }
             }
-            .navigationTitle("Alarm")
+            .navigationTitle("Vigil")
         }
         .preferredColorScheme(.dark)
     }

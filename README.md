@@ -1,4 +1,4 @@
 # Vigil
-Alarm clock for iOS.
+Alarm for iOS
 ## Status
-🚧 Under active development.
+🚧 Under active development
